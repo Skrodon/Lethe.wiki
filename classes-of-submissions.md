@@ -1,0 +1,39 @@
+# Submitters
+
+On this page, we try to list characteristics of different kinds of take-down requests, to be able to check whether the proposed implementation will be able to cover this.
+
+1. People requesting the removal of parts of their own website:
+
+   1.1. It sometimes happens that people make mistakes, and want them to be removed.  For instance, they accidentally leak information like their phone number.
+
+   1.2. Sometimes, copyright holders complain to website owners and push them to either pay or otherwise remove content.  The person responsible wants to get the copyright violation to be resolved as fast as possible.
+
+   1.3. Some people do not want their website to be indexed at all.
+
+   1.4. Sometimes, people do not want their website data to be used for a specific purpose, like AI learning.
+
+2. People requesting the take-down of parts of other people's website:
+
+   2.1. People report illegal content on other people's website.
+
+   2.2. People incorrectly report content on other people's website.
+
+   2.3. People want other sites to remove information about them personally.
+
+   2.4. People want other sites to remove information they think to own from another website.
+
+3. Authorities
+
+   3.1. Authorities want the removal of highly unlawful content, like child porn.
+
+   3.2. Authorities want the removal unlawful content, like phishing, other fraud, and illegal activities.
+
+   3.3. Authorities want the removal of promotion of terrorist organizations or terrorist activities.
+
+   3.4. Authorities want to take down websites which they do not like.
+
+4. Copyright holders
+
+   4.1. Owners want to block distribution of specific copyrighted material from a website.
+
+   4.2. Copyright holders want to block websites which are (mainly) used to spread copyrighted material.
