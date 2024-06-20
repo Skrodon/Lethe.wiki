@@ -39,3 +39,5 @@ On this page, we try to list characteristics of different kinds of take-down req
    4.1. Owners want to block distribution of specific copyrighted material from a website.
 
    4.2. Copyright holders want to block websites which are (mainly) used to spread copyrighted material.
+
+More?  Discuss it with MarkOv first.
