@@ -1,6 +1,8 @@
 # Submitters
 
-On this page, we try to list characteristics of different kinds of take-down requests, to be able to check whether the proposed implementation will be able to cover this.
+On this page, we try to list characteristics of different kinds of take-down requests, to be able to check whether the proposed implementation will be able to cover th
+
+**It will be impossible** to establish agreement how parties will judge the request categories: it depends on local legal rules, interpretation and personal judgements, and privacy statements.  It, however, may be possible to assign requests uniformly into these categories.
 
 1. People requesting the removal of parts of their own website:
 
@@ -16,7 +18,7 @@ On this page, we try to list characteristics of different kinds of take-down req
 
    2.1. People report illegal content on other people's website.
 
-   2.2. People incorrectly report content on other people's website.
+   2.2. People report disliked content on other people's website.
 
    2.3. People want other sites to remove information about them personally.
 
