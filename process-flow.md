@@ -34,11 +34,19 @@ The Evaluation messages MAY contain
 
 The Request and Evaluation messages can have any number of Attachments.  For instance:
   * proofs of identity of the Request author, Request source, Evaluation author
-  * proof of ownership of the targeted website or domain
+  * proofs of ownership of the targeted website, domain, or urls
   * screenshots of the discussed issues
+  * scans/pdfs of formal paper-form take-down notices
+  * legal details about the request
 
 # Distribution via Feeds
 
 Distribution of the Requests and related Attachments uses Feeds: involved parties MAY give each other access to their Requests and Evaluations.
 
 Probably, it is useful to make "Feed aggregators", which combine multiple feeds with a single purpose.  For instance, security services may want to combine their streams of phishing site reports, so it get easier for Takers to follow them all.
+
+Feeds may implement filters, to reduce the amount of data which is loaded.
+
+# Takers
+
+Every party MUST attempt to handle take-downs seriously, legally only the ones they receive directly. They MAY leave decisions about indirectly received Requests `undecided`, `stalled`, or `incoming`.
