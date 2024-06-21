@@ -9,6 +9,18 @@
 
 Link of the request form https://help.askmediagroup.com/hc/en-us/requests/new?ticket_form_id=360000386952
 
+# Baidu
+
+Offers both infringement take down and counter action.
+
+**Request Process:** a written communication with specific requirements is required, and must be sent to the office address.
+
+link: https://baidu.gcs-web.com/notice-right-holders-block-0
+
+# Bing
+
+
+
 
 
 
