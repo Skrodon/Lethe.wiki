@@ -1,6 +1,6 @@
 # Submitters
 
-On this page, we try to list characteristics of different kinds of take-down requests, to be able to check whether the proposed implementation will be able to cover th
+On this page, we try to list characteristics of different kinds of take-down requests, to be able to check whether the proposed implementation will be able to describe the related processes.
 
 **It will be impossible** to establish agreement how parties will judge the request categories: it depends on local legal rules, interpretation and personal judgements, and privacy statements.  It, however, may be possible to assign requests uniformly into these categories.
 
@@ -36,9 +36,17 @@ On this page, we try to list characteristics of different kinds of take-down req
 
 4. Copyright holders
 
-   4.1. Owners want to block distribution of specific copyrighted material from a website.
+   4.1. Copyright holders want to block distribution of specific copyrighted material from a website.
 
    4.2. Copyright holders want to block websites which are (mainly) used to spread copyrighted material.
+
+5. Revoke take-down
+
+   5.1. Take-down submitters acknowledge that the take-down was incorrect.
+
+   5.2. Take-down submitters withdraw a part of the take-down claims.
+
+   5.3. The website-owner disagrees with (a part of) the take-down, and wants it to be revoked.
 
 # Discussions
 
