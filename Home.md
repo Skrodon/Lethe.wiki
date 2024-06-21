@@ -14,6 +14,7 @@ This infrastructure does not make decisions, it only collects and distributes re
 
   * study of [[existing take-down]] processes
   * [[classes of submissions]], who submits and why
+  * [[process flow]], take-down life-cycle
   * [[basic message structure]]
 
 ## Participating
