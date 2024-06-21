@@ -13,8 +13,8 @@ This infrastructure does not make decisions, it only collects and distributes re
 ## Technical discussion
 
   * study of [[existing take-down]] processes
-  * [[classes of submissions]], who submits, why, and consequences
-  * message format
+  * [[classes of submissions]], who submits and why
+  * [[basic message structure]]
 
 ## Participating
 
