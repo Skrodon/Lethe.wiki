@@ -1,3 +1,5 @@
+On this page, we describe the process from take-down Sources (parties who receive take-down requests) towards take-down Takers (parties who process the take-downs into their data).
+
 # Sources
 
 At the moment, various website related services have their own take-down procedure.  Probably, legally, they will need to keep it that way: every entity is legally responsible to correct mistakes.  Laws about chain responsibility require every party to have its own "submit take-down" button.  On the other hand: one entry point MAY share the submitted take-down information with other parties (when the submitter agrees).
