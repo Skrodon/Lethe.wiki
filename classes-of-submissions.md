@@ -20,13 +20,13 @@ In the list below, **people** refers to persons or organizations which do not ha
 
    2.1. People report illegal content on other people's website.
 
-   2.2. People report disliked content on other people's website.
+   2.2. People report dislike content on other people's website, like hate-speech, nudity, religious, fake news.
 
-   2.3. People want other sites to remove information about them personally.
+   2.3. People want other sites to remove information about them personally (defamation).
 
-   2.4. People want other sites to remove information they think to own from another website.
+   2.4. People want other sites to remove information they think to own from another website (claimed copyright).
 
-3. Authorities
+3. Authorities (Organizations with a legal responsibility in this process)
 
    3.1. Authorities want the removal of highly unlawful content, like child porn.
 
@@ -36,7 +36,7 @@ In the list below, **people** refers to persons or organizations which do not ha
 
    3.4. Authorities want to take down websites which they do not like.
 
-4. Copyright holders
+4. Copyright holders (Organizations focused on managing publications)
 
    4.1. Copyright holders want to block distribution of specific copyrighted material from a website.
 
