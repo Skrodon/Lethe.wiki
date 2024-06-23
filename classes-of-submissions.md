@@ -4,6 +4,8 @@ On this page, we try to list characteristics of different kinds of take-down req
 
 **It will be impossible** to establish agreement how parties will judge the request categories: it depends on local legal rules, interpretation and personal judgements, and privacy statements.  It, however, may be possible to assign requests uniformly into these categories.
 
+In the list below, **people** refers to persons or organizations which do not have a special legal status in the take-down process.  This in contrast to Authorities, which do have additional legal responsibilities in this process.
+
 1. People requesting the removal of parts of their own website:
 
    1.1. It sometimes happens that people make mistakes, and want them to be removed.  For instance, they accidentally leak information like their phone number.
@@ -39,6 +41,8 @@ On this page, we try to list characteristics of different kinds of take-down req
    4.1. Copyright holders want to block distribution of specific copyrighted material from a website.
 
    4.2. Copyright holders want to block websites which are (mainly) used to spread copyrighted material.
+
+   4.3. Copyright holders really want you to include only a part of each page (an OpenGraph block?), and block everything else.
 
 5. Revoke take-down
 
