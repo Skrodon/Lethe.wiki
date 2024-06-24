@@ -25,6 +25,11 @@ In case the individuals want data to be not appear in search results after it ha
 
 link: https://www.bing.com/webmaster/tools/eu-privacy-request
 
+# brave.com
 
+**Request Process:** send a request to privacy@brave.com
 
+Brave basically does not have a take down service. There is no information about take down request in their policy.
+
+link: https://community.brave.com/t/personal-information-removal/271475/6
 
