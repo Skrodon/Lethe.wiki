@@ -39,4 +39,6 @@ link: https://community.brave.com/t/personal-information-removal/271475/6
 
 DuckDuckGo offers a service to find and remove your personal information, such as your name and address, from data broker sites that store and sell it, helping to combat identity theft and spam. This service is only available in the DuckDuckGo Privacy Pro subscription (US only). However, it seems like this so-called take down service only can scan and remove data from the 53 data broker sites which are listed on DuckDuckGo website.
 
+**Request Process:** provide your personal information to the service, then the service will automate the removal process.
+
 
