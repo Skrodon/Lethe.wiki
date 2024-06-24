@@ -33,3 +33,8 @@ Brave basically does not have a take down service. There is no information about
 
 link: https://community.brave.com/t/personal-information-removal/271475/6
 
+# DuckDuckGo
+
+## Personal Information Removal
+
+
