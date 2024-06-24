@@ -19,8 +19,11 @@ link: https://baidu.gcs-web.com/notice-right-holders-block-0
 
 # Bing
 
+**Request Process:** fill in an online form on Bing support page. 
 
+In case the individuals want data to be not appear in search results after it has been removed from there, they can also submit a cache removal request. To do so, they have to visit the same Content Removal page, provide the URL of the websites that are still showing your information and select ‘Remove outdated cache.’
 
+link: https://www.bing.com/webmaster/tools/eu-privacy-request
 
 
 
