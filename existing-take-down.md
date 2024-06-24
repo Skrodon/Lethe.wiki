@@ -41,4 +41,8 @@ DuckDuckGo offers a service to find and remove your personal information, such a
 
 **Request Process:** provide your personal information to the service, then the service will automate the removal process.
 
+link: https://duckduckgo.com/duckduckgo-help-pages/privacy-pro/personal-information-removal/getting-started/
+
+### Report Copyright or Trademark Infringement
+
 
