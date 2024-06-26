@@ -57,3 +57,9 @@ The email should include the following:
 
 link: https://duckduckgo.com/duckduckgo-help-pages/r-legal/report-copyright-or-trademark-infringement/
 
+# Ecosia
+
+Ecosia does not have take down request service. If users wish to do so, they have to send the request directly to Google and Bing.
+
+link: https://ecosia.helpscoutdocs.com/article/506-content-and-ad-removal-requests-on-ecosia
+
