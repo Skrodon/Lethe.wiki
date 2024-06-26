@@ -45,4 +45,5 @@ link: https://duckduckgo.com/duckduckgo-help-pages/privacy-pro/personal-informat
 
 ### Report Copyright or Trademark Infringement
 
+**Request Process:** send a complain email to [dmca@duckduckgo.com]
 
