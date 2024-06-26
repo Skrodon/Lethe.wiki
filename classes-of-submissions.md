@@ -22,9 +22,11 @@ In the list below, **people** refers to persons or organizations which do not ha
 
    2.2. People report dislike content on other people's website, like hate-speech, nudity, religious, fake news.
 
-   2.3. People want other sites to remove information about them personally (defamation).
+   2.3. People want other sites to remove information about them personally (defamation, doxxing).
 
-   2.4. People want other sites to remove information they think to own (claimed copyright).
+   2.4. People want some other site to remove something personal about them, but the other party only wants to do it for money (extortion)
+
+   2.5. People want other sites to remove information they think to own (claimed copyright).
 
 3. Authorities (Organizations with a legal responsibility in this process)
 
