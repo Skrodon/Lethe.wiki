@@ -44,13 +44,19 @@ In the list below, **people** refers to persons or organizations which do not ha
 
    4.3. Copyright holders really want you to include only a part of each page (an OpenGraph block?), and block everything else.
 
-5. Revoke take-down
+5. Trademark holders (Organizations defending their trademark)
 
-   5.1. Take-down submitters acknowledge that the take-down was incorrect.
+   4.1. Trademark holders want to block a website or webpage, because it illegally uses its established trademark.
 
-   5.2. Take-down submitters withdraw a part of the take-down claims.
+   4.2. Trademark holders want to block a website, because its domain is confusingly close or equal to a their trademark name.
 
-   5.3. The website-owner disagrees with (a part of) the take-down, and wants it to be revoked.
+6. Revoke take-down
+
+   6.1. Take-down submitters acknowledge that the take-down was incorrect.
+
+   6.2. Take-down submitters withdraw a part of the take-down claims.
+
+   6.3. The website-owner disagrees with (a part of) the take-down, and wants it to be revoked.
 
 # Discussions
 
