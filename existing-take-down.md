@@ -63,3 +63,12 @@ Ecosia does not have take down request service. If users wish to do so, they hav
 
 link: https://ecosia.helpscoutdocs.com/article/506-content-and-ad-removal-requests-on-ecosia
 
+# Google
+
+### Personal Content and Product Policies, and Removal Requirements
+
+Users can request to remove:
+
+* explicit or intimate personal images, link: https://support.google.com/websearch/answer/6302812#zippy=%2Cwhat-we-include-in-our-review%2Cwhich-urls-do-i-submit-for-review%2Chow-do-i-request-removal-of-content-thats-no-longer-live
+
+* involuntary fake pornography, link: https://support.google.com/websearch/answer/9116649?sjid=6533902473631666626-EU
