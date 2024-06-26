@@ -24,7 +24,7 @@ In the list below, **people** refers to persons or organizations which do not ha
 
    2.3. People want other sites to remove information about them personally (defamation).
 
-   2.4. People want other sites to remove information they think to own from another website (claimed copyright).
+   2.4. People want other sites to remove information they think to own (claimed copyright).
 
 3. Authorities (Organizations with a legal responsibility in this process)
 
