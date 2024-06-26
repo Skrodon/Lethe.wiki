@@ -45,5 +45,13 @@ link: https://duckduckgo.com/duckduckgo-help-pages/privacy-pro/personal-informat
 
 ### Report Copyright or Trademark Infringement
 
-**Request Process:** send a complain email to [dmca@duckduckgo.com]
+**Request Process:** send a complaint email to dmca@duckduckgo.com or a writing file to the office.
+
+The email should include the following:
+
+
+    * An identification of the copyrighted work(s) or trademark(s) that you claim have been infringed;
+    * A description of the nature and location of the work(s) that you claim to be infringing, with the URL(s) where the work(s) are located;
+    * A statement that you have a good faith belief that use of the material in the manner complained of is not authorized by the rights holder, its agent, or the law; and
+    * A statement that the information in your DMCA Notice is accurate, and under penalty of perjury, that you are the rights holder or are authorized to act on their behalf.
 
