@@ -46,9 +46,9 @@ In the list below, **people** refers to persons or organizations which do not ha
 
 5. Trademark holders (Organizations defending their trademark)
 
-   4.1. Trademark holders want to block a website or webpage, because it illegally uses its established trademark.
+   4.1. Trademark holders want to block a website or webpage, because it illegally uses its established trademark name or logo.
 
-   4.2. Trademark holders want to block a website, because its domain is confusingly close or equal to a their trademark name.
+   4.2. Trademark holders want to block a website, because its domain is equal (or confusingly close) to their trademark name or logo.
 
 6. Revoke take-down
 
