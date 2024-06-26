@@ -69,6 +69,16 @@ link: https://ecosia.helpscoutdocs.com/article/506-content-and-ad-removal-reques
 
 Users can request to remove:
 
-* explicit or intimate personal images, link: https://support.google.com/websearch/answer/6302812#zippy=%2Cwhat-we-include-in-our-review%2Cwhich-urls-do-i-submit-for-review%2Chow-do-i-request-removal-of-content-thats-no-longer-live
+* explicit or intimate personal images from Google search results, link: https://support.google.com/websearch/answer/6302812#zippy=%2Cwhat-we-include-in-our-review%2Cwhich-urls-do-i-submit-for-review%2Chow-do-i-request-removal-of-content-thats-no-longer-live
 
-* involuntary fake pornography, link: https://support.google.com/websearch/answer/9116649?sjid=6533902473631666626-EU
+* involuntary fake pornography from Google search results, link: https://support.google.com/websearch/answer/9116649?sjid=6533902473631666626-EU
+
+* irrelevant pornography from Google search results for your name, link: https://support.google.com/websearch/answer/11320483
+
+* personally identifiable info or doxxing content from Google Search, link: https://support.google.com/websearch/answer/9673730
+
+* content about me on sites with exploitative removal practices from Google, link: https://support.google.com/websearch/answer/9172218
+
+* images of minors from Google search results, link: https://support.google.com/websearch/answer/10949130
+
+
