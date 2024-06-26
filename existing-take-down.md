@@ -55,3 +55,5 @@ The email should include the following:
 * A statement that you have a good faith belief that use of the material in the manner complained of is not authorized by the rights holder, its agent, or the law; and
 * A statement that the information in your DMCA Notice is accurate, and under penalty of perjury, that you are the rights holder or are authorized to act on their behalf.
 
+link: https://duckduckgo.com/duckduckgo-help-pages/r-legal/report-copyright-or-trademark-infringement/
+
