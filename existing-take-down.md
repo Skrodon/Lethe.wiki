@@ -81,4 +81,12 @@ Users can request to remove:
 
 * images of minors from Google search results, link: https://support.google.com/websearch/answer/10949130
 
+**Request Process:** fill in an online request at https://support.google.com/websearch/contact/content_removal_form?sjid=2482001684172610313-EU
+
+### Copyright
+
+**Request Process:** fill in an online request at https://support.google.com/legal/troubleshooter/1114905?sjid=1506961361765748696-EU
+
+Google may forward the content in the take down request notice to [Lumen](https://lumendatabase.org/), which publishes these notices after removing certain personal information.
+
 
