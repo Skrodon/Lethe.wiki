@@ -1,4 +1,4 @@
-# ask.com
+# ask.com (06/2024)
 
 **Request Process:** To submit a Right to be Forgotten (RTBF) request, individuals must provide proof of identity, the specific URLs they wish to have removed, and the reason for the request. Or the individuals have to send a written version of the Digital Millennium Copyright Act (DMCA) to their office (https://www.artistic-license.org/takedowns/ask-takedown-process/).
 
@@ -9,7 +9,7 @@
 
 Link of the request form https://help.askmediagroup.com/hc/en-us/requests/new?ticket_form_id=360000386952
 
-# Baidu
+# Baidu (06/2024)
 
 Offers both infringement take down and counter action.
 
@@ -17,7 +17,7 @@ Offers both infringement take down and counter action.
 
 link: https://baidu.gcs-web.com/notice-right-holders-block-0
 
-# Bing
+# Bing (06/2024)
 
 **Request Process:** fill in an online form on Bing support page. 
 
@@ -25,7 +25,7 @@ In case the individuals want data to be not appear in search results after it ha
 
 link: https://www.bing.com/webmaster/tools/eu-privacy-request
 
-# brave.com
+# brave.com (06/2024)
 
 **Request Process:** send a request to privacy@brave.com
 
@@ -33,7 +33,7 @@ Brave basically does not have a take down service. There is no information about
 
 link: https://community.brave.com/t/personal-information-removal/271475/6
 
-# DuckDuckGo
+# DuckDuckGo (06/2024)
 
 ### Personal Information Removal
 
@@ -57,13 +57,13 @@ The email should include the following:
 
 link: https://duckduckgo.com/duckduckgo-help-pages/r-legal/report-copyright-or-trademark-infringement/
 
-# Ecosia
+# Ecosia (06/2024)
 
 Ecosia does not have take down request service. If users wish to do so, they have to send the request directly to Google and Bing.
 
 link: https://ecosia.helpscoutdocs.com/article/506-content-and-ad-removal-requests-on-ecosia
 
-# Google
+# Google (06/2024)
 
 ### Personal Content and Product Policies, and Removal Requirements
 
