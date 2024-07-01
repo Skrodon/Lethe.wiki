@@ -89,4 +89,13 @@ Users can request to remove:
 
 Google may forward the content in the take down request notice to [Lumen](https://lumendatabase.org/), which publishes these notices after removing certain personal information.
 
+# lycos.com (07/2024)
+
+### Copyright
+
+**Request Process:** provide a document which includes all of the requirements as listed on their [website](https://info.lycos.com/resources/abuse/). The document can be sent to them by email or posted to their office.
+
+### Request for removal from search results
+
+Since Lycos gets search results form Yahoo!, users have to directly send the request for removal to Yahoo!
 
