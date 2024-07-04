@@ -99,3 +99,16 @@ Google may forward the content in the take down request notice to [Lumen](https:
 
 Since Lycos gets search results form Yahoo!, users have to directly send the request for removal to Yahoo!
 
+# Yandex (07/2024)
+
+**Request Process:** users can report content on Yandex pages that they believe infringes on their rights or the law by filling in the online form on [Yandex's site](https://yandex.com/support/abuse/)
+
+# Qwant (07/2024)
+
+### Personal information
+
+**Request Process:** users can request removal of one or more search results containing their personal information by filling the form on [Qwant's site ](https://report.qwant.com/removal/en)
+
+### Copyright
+
+Qwant does not really provide removal service for copyright infringement, if the users wish to do so, they have to contact Qwant at [legal@qwant.net](mailto:legal@qwant.net)
