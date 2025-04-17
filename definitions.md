@@ -3,7 +3,7 @@ On this page, and attempt to formalize the terms used.  In this documentation, w
 # Take-down
 
   * Request: a **take-down request** is an attempt to get content of websites removed or altered.  This does imply that the demand is correct or legal.  The request may target the source of the content, collections which contain the content, or published information based on that content.
-  * Material: (a description of) the information which needs to be removed or changed.
+  * Issue: (a description of) the information which needs to be removed or changed.
 
 # Legal
 
@@ -11,7 +11,7 @@ On this page, and attempt to formalize the terms used.  In this documentation, w
   * Action: describes how the Takes has implemented the Request.
   * Entity: a legal Entity, which can be a Person or an Organization.
   * Jurisdiction: an area which MAY have its own regulation, as defined by [ISO-3166-1](https://en.wikipedia.org/wiki/ISO_3166-1)
-  * Target: the Entity which publishes the (possibly infringing) Material.
+  * Target: the Entity which publishes the (possibly infringing) Issue.
   * Taker: an Entity which implements the actual take-down.
 
 # Messaging
