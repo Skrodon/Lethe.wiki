@@ -1,10 +1,14 @@
-On this page, we describe the process from take-down Sources (parties who receive take-down requests) towards take-down Takers (parties who process the take-downs into their data).
+On this page, we describe the process from take-down Requester (parties who receive take-down requests) towards take-down Takers (parties who process the take-down consequences into their data).
+
+All words which start with a capital have a [[definition]].
 
 # Sources
 
-At the moment, various website related services have their own take-down procedure.  Probably, legally, they will need to keep it that way: every entity is legally responsible to correct mistakes.  Laws about chain responsibility require every party to have its own "submit take-down" button.  On the other hand: one entry point MAY share the submitted take-down information with other parties (when the submitter agrees).
+At the moment, various internet services have their own process to handle take-down Requests. (EU) Laws about chain responsibility require every data handler to implement removal and modification processes: you cannot ignore your responsibility. Taking the legally correct action on the Request is often not easy, sometimes pretty hard.
 
-There are quite a number of different take-down requests, which may require complex or multiple forms to be entered.  There may be a case to produce at least one central service which supports them all.  People arrive on that central service via one of the parties which have to accept take-downs,
+On the moment, there is no central board which decides whether data has to be removed or changed. Legally, it will need to stay it that way: every Entity is legally responsible to implement their local law in responding to them.  However, it is useful to share and improve the way people submit these Requests, and to share the effort in processing these requests towards the Target.  Some parties can contribute facts about the Request. Some services may share their decisions.
+
+There are quite a number of different [[implementations of take-down requests|existing take-down]], which may require complex or multiple forms to be entered.  There may be a case to produce at least one central service which supports them all.  People arrive on that central service via one of the parties which have to accept take-downs,
 and the forms will be styled like that party.  Also, the submitted take-down will be the responsibility of the initial party, which will be explicitly stated in the generic interface.
 
 Parties which may collect new take-downs:
@@ -18,13 +22,11 @@ Either via a program, or by handling form, these sources produce "Take-down Requ
 
 # Evaluation
 
-Any party interested can post "Take-down Evaluation" messages.  They refer to a Request message via its identifier.
+Any party interested can post Messages with take-down Evaluations.  They refer to a take-down Request message via its unique Identifier.
 
-By sharing the Evaluation messages, parties can see what other parties have discovered and/or decided about the Request. This may help the decision makers at the Targets to derive their own conclusions.
+By sharing their Evaluations, parties can see what other Entities have discovered and/or decided about handling the Request. This may help the decision makers at the Takers to derive their own conclusions.
 
-Every party can post Evaluations about any Request.  When a party publishes a new Evaluation about the same Request, then the oldest version gets withdrawn.
-
-The Evaluation messages MAY contain
+In generic terms, the Evaluation messages MAY contain
   * the decision made/the action taken
   * textual annotations of the offense
   * textual discussion of the actions taken
@@ -51,4 +53,4 @@ Feeds may implement filters, to reduce the amount of data which is loaded.
 
 # Takers
 
-Every party MUST attempt to handle take-downs seriously, legally only the ones they receive directly. They MAY leave decisions about indirectly received Requests `undecided`, `stalled`, or `incoming`.
+Every party SHOULD attempt to handle take-downs seriously, legally only the ones they receive directly. They MAY leave decisions for some time, to receive Evaluations from other parties.
