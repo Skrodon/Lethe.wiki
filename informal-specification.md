@@ -20,9 +20,14 @@ In this informal specification, we try to get a grip on the structures without g
   * Version (date).
   * Entity details of the Accuser.
   * Entity details of the Target (when known)/
-  * Description of the issue.
+  * Description of the Issue.
   * Jurisdiction realm of Target.
-  * Attachments as support issue.
+
+# Issue
+  * Webpages, website domains, or Target which need to be changed.
+  * Which change is requested: `remove`, `update`.
+  * Reason for the change: `copyrighted`, `profanity`, `porn`, 'child porn`, `hate speech`, `fake news`, `fraud`.
+  * Attachments that support Issue.
 
 # Evaluation
 
