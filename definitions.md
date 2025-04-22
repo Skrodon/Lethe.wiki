@@ -27,3 +27,4 @@ On this page, and attempt to formalize the terms used.  In this documentation, w
   * Relation: the way an Evaluation relates to a Request or to some other Evaluations.
   * Requestor: the source legal Entity which formulated the take-down Request.
   * Signed: content proven to be produced by an Entity, but publicly available.
+  * Update: a new version of a Request or Evaluation which replaces an older version.  Older versions need to be disguarded.
