@@ -38,6 +38,14 @@ In the list below, **people** refers to persons or organizations which do not ha
 
    3.4. Authorities want to take down websites which they do not like.
 
+   3.5. Authorities want to take down the servers which run website(s) or illegal operations, like DarkWeb
+
+   3.6. Authorities want to take down a cluster of servers which are used for illegal operations.
+
+   3.7. Authorities want to block traffic with services in countries not under their legal control.
+
+   3.8. Authorities Request to listen-in with illegal activities: host or network access.
+
 4. Copyright holders (Organizations focused on managing publications)
 
    4.1. Copyright holders want to block distribution of specific copyrighted material from a website.
